@@ -6,7 +6,12 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT.parents[1]/"shared"))
-from art import KINDS, views
+from art import KINDS
+from draw import sprites
+from stock import BY_ID
+
+def views(kind):
+    return sprites(BY_ID[220+KINDS.index(kind)])
 
 OUT = ROOT/"dist"
 OUT.mkdir(exist_ok=True)

@@ -40,6 +40,7 @@ class Stock:
 
     @property
     def paint(self):
+        if self.id<40:return "tuscan" if "red" in self.tags else "enamel"
         if self.keystone:return "brunswick"
         return 'brunswick' if (self.id<40 and 'red' not in self.tags) or self.body=='tube' and 'stainless' not in self.tags else 'tuscan'
 

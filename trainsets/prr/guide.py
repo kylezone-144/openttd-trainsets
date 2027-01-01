@@ -7,6 +7,7 @@ import re
 from PIL import Image
 from stock import FLEET,BY_ID,ROOT,NUMBERS,MATCH
 from lineup import frame,roster,states,dest
+from profiles import ZOOM_IDS,zoom_side
 
 def picture(pic,scale,alt):
     buf=BytesIO()
@@ -59,6 +60,8 @@ def item(v):
     if same:info+=f'<p><b>Same eight purchase views</b> {", ".join(same)}</p>'
     info+=f'<p><b>Reference notes</b> {ref}</p>'
     sheets=""
+    if i in ZOOM_IDS:
+        sheets+='<figure class="detail"><figcaption>4× side elevation</figcaption>'+picture(zoom_side(i),3,v.name+" • 4× side")+'</figure>'
     for j,state in enumerate(states(v)):
         label={'lead':'Leading','inner':'Intermediate','tail':'Trailing'}[state] if len(states(v))>1 else 'All views'
         sheets+=f'<figure><figcaption>{label}</figcaption>{strip(i,j)}</figure>'

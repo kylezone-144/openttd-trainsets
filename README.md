@@ -10,11 +10,15 @@ Open the GRF link and choose **Download raw file** on GitHub. Put the file in yo
 
 ## Pennsylvania Railroad
 
-![Five PRR formations from the DD1 to the Metroliner](trainsets/prr/dist/lineup.png)
+[![Tuscan red GG1 No. 4876 at sunset](trainsets/prr/previews/gg1.png)](trainsets/prr/previews/)
+
+[High-resolution gallery](trainsets/prr/previews/) · [All 36 electric locomotives](trainsets/prr/previews/electrics.png) · [Passenger trains](trainsets/prr/previews/trains.png) · [Download the 12 PNGs](trainsets/prr/dist/prr_previews.zip)
 
 Start in 1955 for a Tuscan red GG1 with Congressional coaches, or 1972 to see the entire fleet. The [illustrated index](trainsets/prr/dist/vehicle_index.png) shows every purchase option. Download the [offline field guide](trainsets/prr/dist/field_guide.html) to search by class and compare all eight directions.
 
 [Roster](trainsets/prr/dist/roster.csv) · [1954 register](trainsets/prr/dist/register_1954.csv) · [Historical sources](trainsets/prr/SOURCES.md) · [Build and play guide](trainsets/prr/README.md)
+
+[Expansion research](trainsets/prr/research/) covers steam, diesel and freight equipment for FIRS. The current playable release carries passengers and mail.
 
 The [Keystone Limited](trainsets/prr/README.md#keystone-limited) is included in the PRR NewGRF. Search the depot for **K-6** and **Meridian** to find the four fictional vehicles. The historical Keystone tubular train has its own P85K coaches and HP53 power car.
 

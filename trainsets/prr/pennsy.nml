@@ -3,7 +3,7 @@ grf {
     grfid: "PnE1";
     name: string(STR_NAME);
     desc: string(STR_ABOUT);
-    version: 2;
+    version: 3;
     min_compatible_version: 1;
     param {
         company_paint {
@@ -801,6 +801,15 @@ switch(FEAT_TRAINS, SELF, im_19_lead_select, company_paint) {
     1: im_19_lead_cc;
     im_19_lead;
 }
+alternative_sprites(im_19_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,360,96,72,-40,-56] [] [] [] [128,360,96,72,-40,-56] []
+}
+alternative_sprites(im_19_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/gg1_32.png") {
+    [] [] [0,360,96,72,-40,-56] [] [] [] [128,360,96,72,-40,-56] []
+}
+alternative_sprites(im_19_lead_cc, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,864,96,72,-40,-56] [] [] [] [128,864,96,72,-40,-56] []
+}
 
 item(FEAT_TRAINS, unit_19, 19) {
     property {
@@ -841,6 +850,15 @@ switch(FEAT_TRAINS, SELF, im_20_lead_select, company_paint) {
     1: im_20_lead_cc;
     im_20_lead;
 }
+alternative_sprites(im_20_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,432,96,72,-40,-56] [] [] [] [128,432,96,72,-40,-56] []
+}
+alternative_sprites(im_20_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/gg1_32.png") {
+    [] [] [0,432,96,72,-40,-56] [] [] [] [128,432,96,72,-40,-56] []
+}
+alternative_sprites(im_20_lead_cc, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,936,96,72,-40,-56] [] [] [] [128,936,96,72,-40,-56] []
+}
 
 item(FEAT_TRAINS, unit_20, 20) {
     property {
@@ -880,6 +898,15 @@ spriteset(im_21_lead_cc, "gfx/pennsy8.png") { prr_6(8191) }
 switch(FEAT_TRAINS, SELF, im_21_lead_select, company_paint) {
     1: im_21_lead_cc;
     im_21_lead;
+}
+alternative_sprites(im_21_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,288,96,72,-40,-56] [] [] [] [128,288,96,72,-40,-56] []
+}
+alternative_sprites(im_21_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/gg1_32.png") {
+    [] [] [0,288,96,72,-40,-56] [] [] [] [128,288,96,72,-40,-56] []
+}
+alternative_sprites(im_21_lead_cc, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,792,96,72,-40,-56] [] [] [] [128,792,96,72,-40,-56] []
 }
 
 item(FEAT_TRAINS, unit_21, 21) {
@@ -1039,6 +1066,15 @@ switch(FEAT_TRAINS, SELF, im_25_lead_select, company_paint) {
     1: im_25_lead_cc;
     im_25_lead;
 }
+alternative_sprites(im_25_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,0,128,72,-56,-56] [] [] [] [128,0,128,72,-56,-56] []
+}
+alternative_sprites(im_25_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/gg1_32.png") {
+    [] [] [0,0,128,72,-56,-56] [] [] [] [128,0,128,72,-56,-56] []
+}
+alternative_sprites(im_25_lead_cc, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,504,128,72,-56,-56] [] [] [] [128,504,128,72,-56,-56] []
+}
 
 item(FEAT_TRAINS, unit_25, 25) {
     property {
@@ -1077,6 +1113,15 @@ spriteset(im_26_lead_cc, "gfx/pennsy8.png") { prr_8(8341) }
 switch(FEAT_TRAINS, SELF, im_26_lead_select, company_paint) {
     1: im_26_lead_cc;
     im_26_lead;
+}
+alternative_sprites(im_26_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,72,128,72,-56,-56] [] [] [] [128,72,128,72,-56,-56] []
+}
+alternative_sprites(im_26_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/gg1_32.png") {
+    [] [] [0,72,128,72,-56,-56] [] [] [] [128,72,128,72,-56,-56] []
+}
+alternative_sprites(im_26_lead_cc, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,576,128,72,-56,-56] [] [] [] [128,576,128,72,-56,-56] []
 }
 
 item(FEAT_TRAINS, unit_26, 26) {
@@ -1118,6 +1163,15 @@ switch(FEAT_TRAINS, SELF, im_27_lead_select, company_paint) {
     1: im_27_lead_cc;
     im_27_lead;
 }
+alternative_sprites(im_27_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,144,128,72,-56,-56] [] [] [] [128,144,128,72,-56,-56] []
+}
+alternative_sprites(im_27_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/gg1_32.png") {
+    [] [] [0,144,128,72,-56,-56] [] [] [] [128,144,128,72,-56,-56] []
+}
+alternative_sprites(im_27_lead_cc, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,648,128,72,-56,-56] [] [] [] [128,648,128,72,-56,-56] []
+}
 
 item(FEAT_TRAINS, unit_27, 27) {
     property {
@@ -1157,6 +1211,15 @@ spriteset(im_28_lead_cc, "gfx/pennsy8.png") { prr_8(8401) }
 switch(FEAT_TRAINS, SELF, im_28_lead_select, company_paint) {
     1: im_28_lead_cc;
     im_28_lead;
+}
+alternative_sprites(im_28_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,216,128,72,-56,-56] [] [] [] [128,216,128,72,-56,-56] []
+}
+alternative_sprites(im_28_lead, ZOOM_LEVEL_IN_4X, BIT_DEPTH_32BPP, "gfx/gg1_32.png") {
+    [] [] [0,216,128,72,-56,-56] [] [] [] [128,216,128,72,-56,-56] []
+}
+alternative_sprites(im_28_lead_cc, ZOOM_LEVEL_IN_4X, BIT_DEPTH_8BPP, "gfx/gg1_8.png") {
+    [] [] [0,720,128,72,-56,-56] [] [] [] [128,720,128,72,-56,-56] []
 }
 
 item(FEAT_TRAINS, unit_28, 28) {

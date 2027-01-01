@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRR · Expansion catalog</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf5e8;color:#182f2b;font:16px/1.5 system-ui,sans-serif}
+header{background:#112f2c;color:#faf5e8;border-bottom:5px double #dabb75}header section,main{max-width:1420px;margin:auto;padding:26px clamp(16px,4vw,64px)}
+h1{margin:8px 0 0;font: bold clamp(32px,4vw,53px) Georgia,serif}header b{color:#e2be7d;font-size:13px;letter-spacing:.22em}
+p{margin:6px 0}nav,form{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}button,input,select{font:inherit;padding:9px 14px;border:1px solid #cbc3b0;border-radius:4px;background:#fffdf8;color:inherit;max-width:100%}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true]{color:white;background:#802e26;border-color:#802e26}
+input{width:280px;flex:auto}select{max-width:100%}form{margin-top:18px}#count{color:#812c28;font-weight:bold}
+article{background:#fffdf8;border-top:2px solid #112f2c;padding:14px 20px;margin:12px 0 0;display:grid;grid-template-columns:27fr 53fr 20fr;gap:16px;overflow-wrap:anywhere}
+h2{font:bold 23px/1.2 Georgia,serif;margin:3px 0 5px}small{color:#4b6058;font-size:14px}h3{font-size:16px;margin:0}a{color:#79291f;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+aside{text-align:right}article button,article span{font:600 14px system-ui;margin:3px 4px 3px 0;padding:5px 8px;background:#f3ead4;border:none;display:inline-block;border-radius:2px}
+summary{cursor:pointer;color:#812c28;font-size:14px}details a{display:block;font-size:14px}code{color:#88552c;font-size:15px}
+@media(max-width:760px){article{display:block}aside{text-align:left;margin-top:12px}form>*{flex:1 0 45%}form>input{flex-basis:100%}button{padding:8px}}
+</style>
+<header><section><b>PENNSYLVANIA RAILROAD</b>
+<h1>Expansion catalog</h1><p>Steam, diesel and freight research for OpenTTD &nbsp;·&nbsp; Proposed refits for FIRS 5.2.0</p></section></header>
+<main><nav id="nav" aria-label="Catalog sections"></nav>
+<p id="hint"></p>
+<form id="filters" role="search">
+<input id="query" type="search" placeholder="Search class, model, commodity or label" aria-label="Search">
+<select id="econ" aria-label="Economy"><option value="">All economies</option></select>
+<select id="tier" aria-label="Priority"><option value="">All priorities</option><option value="1">1 · Core</option><option value="2">2 · Expansion</option><option value="3">3 · Specialist</option><option>Check</option><option>Exclude</option></select>
+<select id="profile" aria-label="Equipment type"><option value="">All car types</option></select>
+<button type="reset">Reset</button></form>
+<p id="count" aria-live="polite"></p><div id="results"></div></main>
+<script>
+const rows=@@ROWS@@,refs=@@REFS@@,economies=@@ECON@@;
+const $=id=>document.getElementById(id), sections={firs:'FIRS cargoes',freight:'Freight cars',steam:'Steam',diesel:'Diesel',profiles:'Refit profiles'};
+const hints={
+ firs:'Select an economy and a cargo, then choose a car type to see possible equipment. Passenger and mail vehicles are already playable.',
+ freight:'Counts refer to the October 1954 interchange snapshot. “By” dates indicate sightings. Refits are proposals for a car family. Select a cargo label to trace its other options.',
+ steam:'Dates describe builds, rebuilds or individual examples. Check entries need more research. Several classes share one entry.',
+ diesel:'Reference years can differ from delivery dates. A and B units share one listing. Two Penn Central deliveries are marked Exclude.',
+ profiles:'These are drawing and refit ideas. Each variant would use a suitable subset of the cargoes shown.'};
+const types=Object.fromEntries(rows.profiles.slice(1).map(r=>[r[0],r]));
+const cargos=rows.firs.slice(1), input=$('query'),tier=$('tier'),econ=$('econ'),prof=$('profile');
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let view='firs';
+function chip(profile){
+ const target=['pass','mail'].includes(profile)?'profiles':'freight';
+ return '<button data-go="'+target+'" data-type="'+profile+'">'+esc(types[profile][1])+'</button>';
+}
+function tags(result){
+ return result.map(c=>'<button data-go="firs" data-code="'+c[0]+'" title="'+esc(c[1])+'">'+c[0]+'</button>').join('');
+}
+function sources(keys){
+ return '<details><summary>Sources</summary>'+keys.split(' ').flatMap(k=>refs[k]).map(([title,url])=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(title)+'</a>').join('')+'</details>';
+}
+function show(){
+ const cars=['firs','freight','profiles'].includes(view);
+ econ.hidden=prof.hidden=!cars;
+ tier.hidden=['firs','profiles'].includes(view);
+ $('hint').textContent=hints[view];
+ $('nav').innerHTML=Object.entries(sections).map(([k,n])=>'<button data-go="'+k+'" aria-pressed="'+(k===view)+'">'+n+'</button>').join('');
+ const find=input.value.trim().toLowerCase().split(/\s+/),out=[];
+ const selected=cargos.filter(r=>!econ.value||r[2].split(' / ').includes(econ.value));
+ const exact=view==='firs'&&find.length===1&&cargos.some(r=>r[0]===find[0].toUpperCase());
+ for(const row of rows[view].slice(1)){
+  const [a,b,c,d,e,f,g,h,i,j]=row;
+  const p={freight:g,profiles:a}[view];
+  const t={freight:h,steam:e,diesel:f}[view];
+  if(exact&&a!==find[0].toUpperCase())continue;
+  if(tier.value&&t&&t!==tier.value)continue;
+  if(view==='firs'&&(!selected.includes(row)||(prof.value&&!d.split(' ').includes(prof.value))))continue;
+  const valid=p?selected.filter(r=>r[3].split(' ').includes(p)):[];
+  if(p&&((prof.value&&prof.value!==p)||!valid.length))continue;
+  const index=[...row,...valid.map(r=>r[0]+' '+r[1]),...(view==='firs'?d.split(' ').map(k=>types[k][1]):[])].join(' ').toLowerCase();
+  if(!find.every(q=>index.includes(q)))continue;
+  let title,meta,note,lead='',buttons='',extra='';
+  if(view==='firs'){title=b;meta=a;note=f;lead='Example · '+e;buttons=d.split(' ').map(chip).join('');extra='<small>'+esc(c)+'</small>'}
+  if(view==='freight'){title=a;meta=[c,d,f].filter(Boolean).join(' · ');lead=types[p][1];note=i||types[p][3];buttons=tags(valid);extra=e?'<small>'+Number(e).toLocaleString('en-US')+' cars in 1954</small>':''}
+  if(view==='steam'){title=a;meta=b+' · '+(c||'Year unconfirmed');lead=d;note=f}
+  if(view==='diesel'){title=d;meta=a+' · '+b;lead=c+' · '+e;note=g}
+  if(view==='profiles'){title=b;meta='Example · '+c;note=d;buttons=tags(valid);extra=chip(a)}
+  const credit=view==='profiles'?'':sources(row.at(-1));
+  out.push('<article><div><h2>'+esc(title)+'</h2><small>'+esc(meta)+'</small></div><div><h3>'+esc(lead)+'</h3>'+esc(note)+'<div>'+buttons+'</div></div><aside>'+(t?'<span>'+(/^\d$/.test(t)?'Tier ':'')+esc(t)+'</span><br>':'')+extra+credit+'</aside></article>');
+ }
+ $('results').innerHTML=out.join('');
+ $('count').textContent=out.length+' of '+(rows[view].length-1)+' entries';
+}
+for(const name of economies)econ.add(new Option(name,name));
+for(const [key,r] of Object.entries(types))prof.add(new Option(r[1],key));
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('[data-go]');if(!b)return;
+ view=b.dataset.go;prof.value=b.dataset.type||'';input.value=b.dataset.code||'';tier.value='';
+ if(['steam','diesel'].includes(view))econ.value='';
+ show();window.scrollTo(0,0);
+});
+$('filters').addEventListener('input',show);
+$('filters').addEventListener('reset',()=>setTimeout(show,0));
+$('filters').addEventListener('submit',e=>e.preventDefault());
+show();
+</script></html>

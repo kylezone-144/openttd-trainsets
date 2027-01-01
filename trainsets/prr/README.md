@@ -2,11 +2,27 @@
 
 [NewGRF](dist/prr_electric_lines.grf) · [Full package](dist/prr_electric_lines.zip) · [Illustrated field guide](dist/field_guide.html)
 
-![PRR electric train formations](dist/lineup.png)
+[![Tuscan red GG1 No. 4876 at sunset](previews/gg1.png)](previews/)
+
+[High-resolution sprite gallery](previews/) · [Download all 12 PNGs](dist/prr_previews.zip) · [Passenger train formations](previews/trains.png)
 
 An OpenTTD train set covering 1862–1967, from early wooden coaches to the Metroliner trials. The 192 purchase options share 54 depot groups. The historical roster covers 36 locomotives and locomotive variants, 28 powered cars, four electric-service trailers and 120 coaches and associated cars. The fictional Keystone Limited adds four more vehicles.
 
+## Electric profiles · revision 3
+
+[Before and after](dist/electric_profiles.png) · [P5 family comparison](dist/p5_family.png) · [P5b roof detail](dist/p5b_detail.png)
+
+Revised drawings cover all 36 historical locomotive entries, the powered cars and the fictional K-6. The GG1 has higher hoods, inset cab windows and two groups of three drivers. The P5a Modified shares the raised center cab silhouette with a shorter body and a single group of three large drivers. The P5b retains the earlier boxcab, with powered outer trucks, one folded pantograph and one raised.
+
+The four GG1 variants, P5a boxcab, P5a Modified and P5b have dedicated 4× side sprites in fixed and company colours. Other directions use the normal sprite grid. The comparison plates enlarge sprite pixels for inspection.
+
+## Expansion research
+
+[Open the searchable expansion catalog](dist/expansion.html) or browse [the proposed roster, refits and sources](research/README.md). Steam, diesel and freight entries are research for a future expansion. This build carries passengers and mail.
+
 ## Play
+
+**Upgrading from revision 2** — Replace `prr_electric_lines.grf` with the new file and rescan NewGRFs. Revision 3 keeps the same `PnE1` identifier and all 192 vehicle IDs. A single copy is enough for new games.
 
 1. Copy `dist/prr_electric_lines.grf` into your OpenTTD NewGRF folder. On Windows the usual location is `Documents\OpenTTD\newgrf`.
 2. Open NewGRF Settings, rescan if needed, add **Pennsylvania Railroad - Electric Lines**, then apply the changes before starting a new game. The release was tested with OpenTTD 15.0 on Windows. No track set or other vehicle set is required for the electric era.
@@ -58,15 +74,19 @@ These OpenTTD screenshots show the original standalone prototype with OpenGFX, b
 
 ## Rebuild and test
 
-The ZIP includes the shared pixel grid and GG1 drawing in [shared/art.py](../../shared/art.py). From the repository or extracted ZIP root, with Python 3.11 or newer, run these commands in order.
+The ZIP includes the [shared pixel grid](../../shared/art.py), [normal electric drawings](electrics.py) and [extra zoom sides](gg1.py). From the repository or extracted ZIP root, with Python 3.11 or newer, run these commands in order.
 
 ```text
 python -m pip install -r requirements.txt
 python trainsets/prr/build.py
+python trainsets/prr/profiles.py
+python trainsets/prr/gallery.py
 python trainsets/prr/lineup.py
 python trainsets/prr/keystone.py
 python trainsets/prr/guide.py
+python trainsets/prr/research/catalog.py
 node trainsets/prr/test/guide.cjs
+node trainsets/prr/test/catalog.cjs
 python trainsets/prr/test_game.py
 python trainsets/prr/package.py
 ```

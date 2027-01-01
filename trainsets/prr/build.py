@@ -8,13 +8,14 @@ from PIL import Image
 from nml.palette import raw_palette_data
 from stock import FLEET, BY_ID, ROOT, MATCH, NUMBERS
 from draw import sprites
+import gg1
 
 HEADER="""// Generated from fleet.txt by build.py
 grf {
     grfid: "PnE1";
     name: string(STR_NAME);
     desc: string(STR_ABOUT);
-    version: 2;
+    version: 3;
     min_compatible_version: 1;
     param {
         company_paint {
@@ -131,6 +132,15 @@ spriteset({g}_cc, "gfx/pennsy8.png") {{ prr_{v.length}({y+len(rows)*30}) }}
     1: {g}_cc;
 {red_case}    {g};
 }}""")
+        if i in gg1.ZOOM_IDS:
+            # Empty alternatives use the normal view for the other six bearings.
+            w=v.length*16
+            dx=4*list(boxes(v.length))[2][3]
+            for suffix,depth,delta in (("",8,0),("",32,0),("_cc",8,72*len(gg1.ZOOM_IDS))):
+                line=72*gg1.ZOOM_IDS.index(i)+delta
+                bits.append(f"""alternative_sprites({g}{suffix}, ZOOM_LEVEL_IN_4X, BIT_DEPTH_{depth}BPP, "gfx/gg1_{depth}.png") {{
+    [] [] [0,{line},{w},72,{dx},-56] [] [] [] [128,{line},{w},72,{dx},-56] []
+}}""")
     buy=f"im_{i}_{states(v)[0]}_select"
     show=buy
     if len(states(v))>1:
@@ -192,6 +202,7 @@ def build():
     os.chdir(ROOT)
     for folder in ("gfx","lang","dist"):Path(folder).mkdir(exist_ok=True)
     rows,shared,red_rows=make_art()
+    gg1.save(FLEET)
     src=HEADER+"".join(template(n) for n in sorted({v.length for v in FLEET}))
     src+="".join(vehicle(v,rows,red_rows) for v in FLEET)
     Path("pennsy.nml").write_text("\n".join(l.rstrip() for l in src.splitlines())+"\n",encoding="utf-8")

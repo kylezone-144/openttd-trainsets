@@ -10,9 +10,7 @@ art.SWATCH.update({"u":(122,"603629"),"v":(124,"a25d38"),"z":(37,"d9995b"),
                    "x":(34,"674f34"),"p":(131,"4c4d67"),"q":(133,"8f93ae"),
                    "m":(38,"d4b679"),"o":(29,"999049"),"t":(45,"c6634b")})
 
-def sym(a,y,s):
-    assert len(s)*2 == a.w,(s,a.w)
-    a.line(0,y,s+s[::-1])
+import electrics
 
 def rep(s,n):
     return (s*(n//len(s)+1))[:n]
@@ -27,164 +25,12 @@ def side_pan(a,x,raised):
         a.stamp(x-3,4,"  434  "," 25342 ")
     a.line(x-2,6,"32423")
 
-def motor(v):
-    b,d=v.body,v.tags
-    w=v.length*4
-    a=Grid(w,18)
-    if b=="gg":
-        a=art.profile("motor",False)
-        if "rivets" in d:
-            sym(a,7,"......4565863443")
-            sym(a,12,"dedcdbccdbdcdbdd")
-            sym(a,14,"bcggGGGggggGGGrr")
-        elif "broad" in d:
-            sym(a,13,"cHGGGGGGGGGGGGHH")
-            sym(a,14,"bbbcbbbcbbbcbbrr")
-        else:
-            sym(a,13,"cHggggggggggggHH")
-            sym(a,14,"bcgGHHGGGmmGGGrr")
-        return a
-    if b=="shop":
-        a.stamp(0,7, "   355443   ","   eeeeec   ","   knnknb   ","   lijkic   ",
-                ".fedcdddefd.","Ldbcbdbcbdcr","cdbcccccccdb","gGGGGGGGGGGg","123333333321",
-                " 0415045140 ","  020  020  ")
-        return a
-    # Vents, a narrow letterboard, pilots and inspection doors.
-    bar(a,6,".3","43443","3.")
-    bar(a,7,"26","65656","63")
-    bar(a,8,"5f","eeeefee","f5")
-    bar(a,9,"dd","cdcc","dd")
-    bar(a,10,"ec","ccbc","ce")
-    bar(a,11,"dc","ccbc","cd")
-    bar(a,12,"cd","dbcc","dc")
-    bar(a,13,"cc","cdcc","cc")
-    bar(a,14,"dg","gggg","gd")
-    bar(a,15,"1a","bcbb","a1")
-    bar(a,16,"23","222122","32")
-    bar(a,17,"10","101010","01")
-    louver="aba" if "vents" in d or "slats" in d else "anc"
-    for x in range(5,w-5,4):
-        a.stamp(x,9,louver,"cdc",louver)
-    for x in (1,w-4):
-        a.stamp(x,9,"nnc","klc","iic","cdb")
-    bar(a,16,"12","354513214","21")
-    for x in (2,w-7):
-        a.stamp(x,16,"53635","01010")
-    if b=="pair":
-        for x in (w//2-4,w//2+1):
-            a.stamp(x,9,"njn","klk","bij")
-        a.stamp(w//2-1,6,"..","12","13","ab","ab","ab","ab","ab","12","01","11","00")
-        for x in (w//4,3*w//4):
-            a.line(x-2,13,"gHHg")
-        if "helper" in d:
-            for x in (3,19): a.line(x,5,"1344655221")
-        if "trial" in d:
-            for x in (3,w//2+3):
-                a.stamp(x,6,".233333332.","34666666643","5eeefffeee5",
-                         "cnndcnndcnc","cjkdcjkdcjc","cbaccccccac")
-        if v.code=="DD1":
-            for x in (4,20):
-                a.stamp(x,8,"fdefedef","bnnddnnb","ckkddkkc","bcbddbcc")
-                a.line(x,14,"ggmggmgg")
-    elif b=="stream":
-        # Cab setbacks and hoods. R1, DD2 and modified P5s have different pilots.
-        for i in range(2):
-            at=0 if i==0 else w-7
-            nose=["......3",".....46","....6fd","....eki","..6ffli",".feedcd",
-                  "edddccc","dGgcccc","cbGHGGG","1bccbbb"]
-            if "modified" in d: nose[3:6]=["..6ffki",".eeddli","edddccc"]
-            if "freight" in d: nose[2:6]=["....5de","...5eni",".5fedjk","feddcdc"]
-            for y,s in enumerate(nose,6): a.line(at,y,s if i==0 else s[::-1])
-        bar(a,9,"".join(a.rows[9][:7]),"bccb", "".join(a.rows[9][-7:]))
-        a.stamp(w//2-2,12,"drrd","mHHm","GrrG")
-        if "rigid" in d: a.stamp(8,16,"752752752752","140140140140")
-        if "freight" in d: a.stamp(6,16,"7265221122562572","1301301001031031")
-    elif b=="hood":
-        # E44 equipment hood with cab and railed walkways.
-        bar(a,6,"...","343421","...")
-        bar(a,7,"..","65564","..")
-        bar(a,8,".6","ffeeeef","6.")
-        for x in range(2,w-2,3):
-            a.stamp(x,9,"bdb","ada","bdb","cdc","cbc")
-        a.stamp(4,5,".35553.","4666664","fddddee","dnininc","ekljkle","dccccdc",
-                "crrggdc","drrccdc","dbbcbbc")
-        a.stamp(0,9,".6","ee","dd","cc","cr","mc")
-        a.stamp(w-2,9,"6.","ee","dd","cc","cr","cm")
-        bar(a,14,"6","gmmmm","6")
-        bar(a,15,"1","31222","1")
-        for x in (1,w-9): a.stamp(x,16,"53543535","01012010")
-        if "silicon" in d:a.stamp(13,6,"122312341","544544544","ededeedee")
-        a.stamp(10,15,"11123211","..2332..","........")
-    elif b=="rect":
-        bar(a,6,"..4","34353","3.")
-        bar(a,7,".67","666565","63")
-        bar(a,8,"6fe","eeeed","ec")
-        a.stamp(0,9,"ednknc","bcklkc","cccdbc","cddcdc","ggcccc","bcGggg")
-        if "two" in d: bar(a,12,"decd","ddddbcc","b3")
-        else:
-            for x in range(8,w-3,4):
-                a.stamp(x,9,"121","434","121","bcb")
-        if "three" in d:a.stamp(w//2-3,16,"453354","010010")
-        if "six" in d:
-            for x in (1,w-9):a.stamp(x,16,"25363535","01001010")
-        a.stamp(w//2-2,13,"grrg","mHHm")
-    else:
-        if "switch" in d:
-            a.stamp(0,8,"5eeeeeeeeeef","dninnccninid","ekjklddjkjke","bccbcbcbbccb",
-                     "dcccdrrdcccd","cccbcrrcccbc","gggggggggggg","12bbaaaabb21","025362536520","010310310310")
-        elif "cascade" in d:
-            a.stamp(0,7,"..4","..5","..e",".6f","5ec","dcc")
-            a.stamp(w-3,7,"4..","5..","e..","f6.","ce5","ccd")
-            a.line(12,6,".323432.")
-            a.stamp(12,7,"41122214","5e4554e5")
-            for x in (3,w-11):a.stamp(x,16,"35265253","01031010")
-        else:
-            if "tall" in d or "heavy" in d: bar(a,5,"...","3443","...")
-            if "trial" in d:bar(a,8,"5","66777","5")
-            if "slats" in d:bar(a,10,"ejkd","abdc","dkje")
-            if "pacific" in d or "heavy" in d:
-                for x in (5,9,w-8):
-                    a.stamp(x,9,"2n2","6k6","232")
-                a.stamp(7,16,"3735373537","0410041004")
-                if "traction" in d:bar(a,15,"1","23453","1")
-            a.stamp(w//2-2,12,"drrd","gHHg")
-    if 'rods' in d:
-        for x in ([2,w//2+2] if b=="pair" else [w//2-6]):
-            a.stamp(x,15,"125213252125","157775557751","012102210210")
-    if "pacific" in d:
-        a.stamp(6,15,"275135715172","462354623462","153010530135")
-    if "heavy" in d:
-        a.stamp(6,15,"262262262262","453453453453","030030030030")
-    if "light" in d:
-        a.stamp(7,15,"26311a1362","4673013764","1531..1351")
-    if b=="rect" and "three" not in d:
-        a.stamp(w//2-3,16,".3223.","......")
-    if b=="stream":
-        a.stamp(4,8,"5eed","dnin","eklk","edcc")
-        a.stamp(w-8,8,"dee5","nind","klke","ccde")
-        a.stamp(w//2-2,9,"3232","eded","cccc")
-    if b!="stream":a.stamp(0,10,"Y","L")
-    else:a.stamp(0,12,"L")
-    a.line(w-1,12,"r")
-    for x in v.poles:side_pan(a,x,x==v.poles[-1])
-    return a
-
 def face(v,front,lit):
     """Visible face, looking down the track. Each row includes both shoulders."""
     b,d=v.body,v.tags
     lamp=front and lit=="lead" and v.hp
     markers=not front and lit=="tail" and (v.motorcar or "tail" in d)
-    if b in ("stream","gg"):
-        rows=["2nifffjn","2jkedefk","bcdfedcc","aGcddcHd","acHbbHcc",
-              "2bcHHbc3","1arrrra1","32200223","12013021"]
-        if "modified" in d:rows[3:5]=["gccccccg","bgccccgc"]
-    elif b in ("shop","box","pair","rect","hood"):
-        rows=["edddddfe","dnknbnkd","djlkbkjd","ccdccddc","dggccggd",
-              "bbcrrcbb","1gggggg1","23100132","01011010"]
-        if b=="hood":rows[:5]=["3ffccef3","2nnddnn2","3kkddkk3","4bcdccb4","4cbrrbc4"]
-        if b=="rect":rows[1:3]=["dnnncnn4","djklckjd"]
-        if b=="shop":rows[:4]=[".355553.",".ejnkje.","2fdeedf2","dcdbdbcd"]
-    elif markers and "tail" in d:
+    if markers and "tail" in d:
         rows=["67999986","5dHGGHdf","cnniinnc","djkklkjd","edddddde",
               "57dGGd75","35744753","34200243","01211210"]
     elif "singleend" in d and not front:
@@ -220,10 +66,7 @@ def face(v,front,lit):
 
 def roof(v,u):
     b,d=v.body,v.tags
-    if b=="gg":return "35655432"
     if b=="low":return "46888864"
-    if b=="hood":return "24356532" if u not in (2,3,4) else "45788754"
-    if b=="shop":return "34454332" if u in (2,3) else "2bcddcb2"
     if b=="smooth":return "45688754" if u not in (4,5,10) else "35655643"
     if b=="balloon":return "34677643" if u not in (3,4,10) else "34355343"
     if b=="wood" and "early" in d:return "35777753" if u%3 else "34655643"
@@ -234,27 +77,16 @@ def roof(v,u):
     if b in ("bud","silver","metro","aux") or "stainless" in d:
         if u in (3,4,10) and b!="low":return "45745574"
         return "56899865"
-    if v.id<40:
-        if b=="pair" and u in (v.length-1,v.length):return "12221221"
-        if v.code=="DD1":return "34566654" if u%4!=1 else "34533454"
-        if b=="rect":return "24566543" if u%3!=1 else "23343332"
-        return "3ef454e3" if u%4!=1 else "3d6235d3"
     return "45677654" if u not in (3,4,11) else "34544553"
 
 def end(v,front,lit):
     n=v.length*2
     a=Grid(8,n+12)
-    if v.body=="gg":
-        a=art.end_view("motor",front)
-        if 'broad' in v.tags:a.line(0,23,"cHHGGHHd")
-        if 'rivets' in v.tags:a.line(0,14,"36436463")
-        return a
     for i in range(n):
         u=n-i-1 if front else i
         row=roof(v,u)
         if i==0:row=".."+row[2:6]+".."
         if i==1:row="."+row[1:7]+"."
-        if v.body=="stream" and min(i,n-i-1)<2:row="..3ee3.." if i==0 else "2bcffcb2"
         a.line(0,4+i,row)
     a.stamp(0,n+3,*face(v,front,lit))
     for x in sorted(v.poles,reverse=front):
@@ -265,24 +97,13 @@ def end(v,front,lit):
     return a
 
 def diagonal(v,right,front,lit,side):
-    if v.body=="gg":
-        a=art.diagonal("motor",right,front)
-        if 'broad' in v.tags:
-            for y,row in enumerate(a.rows):
-                if y>11:
-                    for x,c in enumerate(row):
-                        if c=='g':row[x]='H'
-        if 'rivets' in v.tags:a.stamp(9,10,"313","434")
-        return a
     n=2*v.length
     a=Grid(n+6,n//2+15)
     for i in range(n):
         # The far end is painted first. Preserve window pairs in the compressed view.
         u=n-1-i if front else i
         c=2*u
-        offset=2 if v.body=="stream" and min(u,n-1-u)<2 else 0
-        if v.body=="low":offset=1
-        if v.body=="shop" and u not in (2,3):offset=3
+        offset=int(v.body=="low")
         cap=roof(v,u)
         for dx in range(7):
             a.line(i+dx,7+(i+dx)//2-dx+offset,cap[dx])
@@ -291,8 +112,8 @@ def diagonal(v,right,front,lit,side):
             ch=pair[u%2]
             if y in (10,11):
                 g=next((s for s in pair if s in "nikljyY"),None)
-                if g and (u%2 or v.id<40):ch=g
-                elif v.id>=40 and not u%2 and g:ch='d' if v.body not in ('silver','metro') else '4'
+                if g and u%2:ch=g
+                elif not u%2 and g:ch='d' if v.body not in ('silver','metro') else '4'
             if y==17 and u in (1,n-2):ch='0'
             if y==16 and u in (2,n-3):ch='4'
             if ch=="." and y<16:ch='b'
@@ -305,12 +126,6 @@ def diagonal(v,right,front,lit,side):
         col=[7,6,4,3,1,0][j]
         for h,s in enumerate(f):
             a.line(x,start+h,s[col])
-    if v.body=="stream":
-        a.stamp(n-1,n//2+4,"   4  "," 5fe  ","eefkn4","beedec","dffedd","cddeed",
-                "cGcccH","bcGGGb","2bbba1")
-        if front:a.line(n+3,n//2+8,"YL")
-    if v.body=="pair":
-        a.stamp(n//2-1,7+n//4, *"23213120")
     if "tail" in v.tags and lit and not front:
         a.stamp(n,n//2+7,"Gdde4","niinn","jkllkd","RddedR")
     for x in sorted(v.poles,reverse=front):
@@ -328,11 +143,13 @@ def diagonal(v,right,front,lit,side):
     return a
 
 def sprites(v,lit=None):
+    if v.id<40:return electrics.views(v)
     if v.keystone:
+        if v.body=="motor":return electrics.views(v)
         kind="chair" if v.body=="lounge" and lit is False else v.body
         return art.views(kind)
     if lit is None:lit="tail" if "tail" in v.tags else "lead"
-    west=motor(v) if v.id<40 else coach(v,lit)
+    west=coach(v,lit)
     east=Grid(west.w,18)
     east.rows=[r[::-1] for r in west.rows]
     return [end(v,False,lit),diagonal(v,False,False,lit,west),east,
@@ -507,10 +324,24 @@ def coach(v,lit):
         a.stamp(w-4,6,"3...","65..","765.","eed4","nnnn","jklj","eedc","gGGR","8763","552.","31..","1...")
         if not stainless:a.stamp(w-4,14,"ccb3","bb2.")
     if v.motorcar:
+        if b=="owl":
+            # MP54 roof transformer rack and a small keystone on trailer motors.
+            a.stamp(5,5,"345242","465343")
+            a.line(w-8,7,"3h3h3")
+            if "heavy" in d:a.stamp(7,12,"W","r")
+        if b=="tube":
+            a.line(3,6,"334343")
+            a.stamp(3,14,"VWWV" if not stainless else "7857")
+        if b in ("silver","metro"):
+            a.stamp(4,6,"35323254","56744565")
+            a.line(10,14,"4355545543")
+            a.line(15,9,"4rr5" if "stl" in d else "3gWg3")
+        for x in (2,w-8):a.stamp(x,16,"352253","010010")
+        a.line(w//2-3,16,"123431")
         if b=="metro" and lit=="lead":a.stamp(0,8,".5","3n","4i","k5","dG","4c")
         if b=="metro" and lit=="tail":a.stamp(w-2,8,"5.","n3","i4","5k","Gd","c4")
         a.line(0,11,"L" if lit=="lead" else "4")
         if lit!="lead":a.line(0,9,"4")
         if lit=="tail":a.line(w-1,12,"R")
-    for x in v.poles:side_pan(a,x,True)
+    for x in v.poles:electrics.arch(a,x,True)
     return a
