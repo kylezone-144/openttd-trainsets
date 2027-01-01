@@ -1,0 +1,201 @@
+# ID | group | class | description | game year | hp | capacity | tonnes | mph | length in eighths | body | details | sources
+# Locomotives
+1|1|AA1|Tunnel test 10001|1905|1400|0|93|60|5|box|dc trial|E R
+2|1|AA1|Tunnel test 10002|1905|1240|0|92|60|5|box|dc vents|E R
+3|3|Odd D|Single-phase 10003|1907|750|0|73|45|5|box|single trial rods|E R
+4|4|Odd DD|Terminal prototype pair|1909|3000|0|178|50|8|pair|dc trial rods|R A
+5|4|DD1|Penn Station pair|1910|3160|0|194|50|8|pair|dc rods|E T
+6|6|FF1|Big Liz helper|1917|4000|0|234|21|8|pair|rods helper|E
+7|7|L5paw|Overhead prototype|1924|3040|0|179|70|6|box|rods tall|E A
+8|7|L5pdw|Westinghouse terminal|1924|3040|0|175|70|6|box|dc rods|E A
+9|7|L5pdb|Brown Boveri terminal|1927|3040|0|176|70|6|box|dc rods vents|E A
+10|7|L5pdg|GE terminal|1927|3040|0|175|70|6|box|dc rods tall|A
+11|11|BB1|AC yard pair|1926|1400|0|142|25|6|pair|switch|E R
+12|11|BB2|Third-rail yard pair|1926|1400|0|142|25|6|pair|dc switch|E R
+13|13|B1|Rat yard switcher|1933|700|0|71|25|3|box|single switch|E T
+14|14|O1|Light passenger|1930|2000|0|156|80|6|box|light|E A
+15|14|O1a|Light passenger|1930|2000|0|157|80|6|box|light vents|E A
+16|14|O1b|Light passenger|1931|2500|0|158|80|6|box|light slats|E A
+17|14|O1c|Light passenger|1931|2500|0|159|80|6|box|light tall|E A
+18|18|P5|Main line prototype|1931|3750|0|170|90|6|box|pacific trial|E R
+19|18|P5a|Main line boxcab|1932|3750|0|175|90|6|box|pacific|E R
+20|18|P5a|Modified cab|1934|3750|0|179|90|6|stream|modified|E R
+21|18|P5b|Powered trucks 4702|1937|5000|0|190|90|6|box|pacific traction|E R
+22|22|L6|Freight prototype|1931|2500|0|155|50|6|box|heavy|E T
+23|22|L6a|Lima freight|1934|2500|0|157|50|6|box|heavy vents|E T
+24|24|R1|Rigid-frame express|1934|5000|0|183|100|7|stream|rigid|E R
+25|25|GG1|Old Rivets 4800|1934|4620|0|216|90|8|gg|rivets|E T
+26|25|GG1|Welded five-stripe|1935|4620|0|216|100|8|gg|stripe|E T G
+27|25|GG1|Tuscan limited|1952|4620|0|216|100|8|gg|red|G T
+28|25|GG1|Broad stripe|1955|4620|0|216|100|8|gg|broad|G T
+29|29|DD2|Freight 5800|1938|5000|0|191|70|7|stream|freight|E A
+30|30|E2b|GE experimental|1951|2500|0|135|75|6|rect|two|E A
+31|31|E3b|Three-truck rectifier|1951|3000|0|171|75|7|rect|three|E B
+32|31|E3c|Six-axle rectifier|1951|3000|0|174|75|7|rect|six|E A
+33|33|FF2|Cascade motors|1956|3300|0|235|50|8|box|cascade|E A
+34|34|E44|Brick freight|1960|4400|0|174|80|7|hood|brick|E T
+35|34|E44a|Silicon rectifier|1963|5000|0|176|80|7|hood|silicon|F
+36|36|Atlas|Dock shunter 2 and 7|1930|200|0|25|15|3|shop|dc switch|A V
+# Electric cars and trailers
+40|40|MP38|Hudson tubes|1911|320|44|33|45|5|tube|dc|H C
+41|40|MP38A|Newark extension|1927|320|44|34|45|5|tube|dc modern|H C
+42|42|MP52|Double-ended 1200-1205|1958|400|44|32|55|5|tube|dc stainless|H
+70|42|MP52|Single-ended 1206-1229|1958|400|44|32|55|5|tube|dc stainless singleend|H
+43|43|MP54E1|Paoli local|1915|400|72|65|55|6|owl|old|M C
+44|43|MP54E2|Suburban motor|1926|400|72|65|55|6|owl|vents|M C
+45|43|MP54E3|Trailer motor|1932|740|72|68|65|6|owl|heavy|M C
+46|43|MP54E5|Wilmington rebuild|1950|450|72|66|65|6|owl|modern|M C
+47|43|MP54E6|Altoona rebuild|1951|508|72|66|65|6|owl|modern slats|M C
+48|48|MPB54E1|Suburban combine|1915|400|52|64|55|6|owl|combine|M C
+49|48|MPB54BE3|Trailer combine|1932|740|40|67|65|6|owl|double heavy|M
+50|48|MPB54E5|Rebuilt combine|1950|450|52|65|65|6|owl|combine modern|M C
+51|51|MB62E1|Baggage motor|1915|400|48|63|55|6|owl|mail baggage|C M
+52|51|MB62E2|Express motor|1926|400|50|64|55|6|owl|mail baggage vents|C M
+53|51|MBM62|Postal motor|1926|400|42|65|55|6|owl|mail postal|M
+54|54|MP54T|Suburban trailer|1932|0|72|50|65|6|owl|trailer|M C
+55|55|MBM62T|Postal trailer|1932|0|44|48|65|6|owl|mail postal trailer|M C
+56|55|BM70KA|Mail trailer|1940|0|54|62|65|8|high|mail postal|C
+57|55|BM70L|Mail trailer|1940|0|54|63|65|8|arch|mail postal|C
+58|58|MP85|Budd Pioneer III|1958|400|100|41|80|8|silver|pioneer|P T
+59|59|MP85B|Silverliner II 201-219|1963|550|124|46|80|8|silver|bud blind|S T X
+71|59|MP85C|Silverliner II 251-269|1963|550|127|46|80|8|silver|bud|S T X
+60|60|MP85DE2|Silverliner III 220-229|1967|550|124|48|80|8|silver|stl|T U
+61|60|MP85EE2|Silverliner III 230-231|1967|550|124|48|80|8|silver|stl|T U
+62|60|MP85FE2|Silverliner III 232-233|1967|550|124|48|80|8|silver|stl|T U
+63|60|MP85GE2|Silverliner III 234-235|1967|550|124|48|80|8|silver|stl|T U
+64|60|MP85HE2|Silverliner III 236-237|1967|550|124|48|80|8|silver|stl|T U
+65|60|MP85JE2|Silverliner III 238-239|1967|550|124|48|80|8|silver|stl|T U
+66|66|MP85E3|DOT test car T1-T4|1967|550|0|49|156|8|silver|test|T Z
+67|67|MP85E4|Metroliner coach|1967|1200|76|76|125|8|metro|coach|T Z
+68|67|MPC85E5|Metroliner snack bar|1967|1200|60|76|125|8|metro|snack|T Z
+69|67|MPB85E5|Metroliner club|1967|1200|34|77|125|8|metro|club|T Z
+# Wooden coaches
+200|200|PA|Early standard coach|1862|0|44|16|35|4|wood|open early low|W
+201|200|PB|Wood coach|1866|0|46|17|35|4|wood|open early|W
+202|200|PC|Wood coach|1870|0|48|18|40|4|wood|open early trim|W
+203|200|PD|Wood coach|1876|0|50|20|40|5|wood|open early trim|W
+204|200|PE|Wood coach|1880|0|52|21|45|5|wood|open early|W
+80|80|PF|Open platform|1886|0|58|23|50|5|wood|open|N W
+205|80|PG|Platform coach|1890|0|54|25|50|5|wood|open trim|W
+206|80|PG|Vestibule coach|1892|0|54|26|50|5|wood|vest trim|W
+81|80|PH|Day coach|1896|0|48|26|55|5|wood|day|N W
+207|80|PH|Vestibule coach|1897|0|48|27|55|5|wood|vest|W
+208|80|PH|Wide vestibule|1898|0|48|28|55|5|wood|wide|W
+209|80|PI|Wood coach|1900|0|56|29|55|5|wood|wide trim|W
+82|82|PK|Narrow vestibule|1902|0|60|35|60|6|wood|vest|K W
+210|82|PK|Early steps|1902|0|60|35|60|6|wood|vest steps|W
+211|82|PK|Revised steps|1903|0|60|35|60|6|wood|vest steps trim|W
+212|82|PK|Wide vestibule|1904|0|60|36|60|6|wood|wide|W
+213|82|PK|Revised heating|1905|0|60|36|60|6|wood|wide heat|W
+214|82|PL|Late wood coach|1906|0|64|38|60|6|wood|wide trim|W
+# Coaches
+83|83|P58|Early coach|1907|0|64|49|65|6|high|old|D
+84|84|mP54|Suburban coach|1908|0|72|45|65|6|owl|plain|M C
+85|84|mP54C|Suburban coach|1915|0|72|47|65|6|owl|plain vents|C
+86|84|mPB54|Short combine|1909|0|52|48|65|6|owl|plain combine|M
+87|84|mPB54B|Long combine|1914|0|40|48|65|6|owl|plain double|M
+88|84|mPBM54|Mail combine|1915|0|24|50|65|6|owl|plain postal|M
+90|90|P70|Original steel|1907|0|88|59|80|8|high|old|Q C
+91|90|P70|Walkover|1926|0|80|60|80|8|high|walk|Q
+92|90|P70|De Luxe 7203-7206|1930|0|56|61|90|8|high|lux|Q C
+133|90|P70|De Luxe 7207-7208|1930|0|60|61|90|8|high|lux blind|C
+134|90|P70|Bucket seats 3600 and 3603|1930|0|80|61|80|8|high|bucket|C
+93|90|P70R|Ice air conditioning|1933|0|80|63|90|8|high|ice|Q
+94|90|P70R|Reduced seating|1936|0|76|64|90|8|high|ice blind|Q
+95|90|P70R|Coach broiler|1935|0|70|65|90|8|high|ice snack|Q
+96|90|P70R|De Luxe|1933|0|80|64|90|8|high|ice lux|Q
+97|97|P70bR|Buffet parlor|1934|0|42|67|90|8|high|club snack|Q C
+98|97|P70c|Parlor compartments|1931|0|54|66|90|8|high|club|Q
+99|97|P70cR|Air-conditioned parlor|1934|0|54|67|90|8|high|club ice|Q
+100|100|P70d|Divided coach|1911|0|88|61|80|8|high|split|Q C
+101|100|P70d|Divided walkover|1928|0|80|62|80|8|high|split walk|Q
+102|100|P70dR|Divided coach with AC|1934|0|80|65|90|8|high|split ice|Q
+103|103|P70R|Scheme 1 luggage|1936|0|60|66|90|8|high|combine ice|Q
+104|103|P70R|Scheme 2 picture windows|1936|0|60|66|90|8|high|picture ice|Q
+105|103|P70eR|Scheme 3 center lavatory|1936|0|42|66|90|8|high|picture split|Q C
+106|103|P70eR|Scheme 4 reclining|1936|0|72|66|90|8|high|picture blind|Q C
+107|103|P70eR|Scheme 5 rotating|1936|0|76|66|90|8|high|blind|Q C
+108|108|P70fR|Scheme 6 single vestibule|1937|0|84|65|90|8|arch|one|Q C
+109|108|P70faR|Double vestibule|1938|0|80|65|90|8|arch|walk|Q C
+110|108|P70fbR|Postwar clerestory|1948|0|72|66|90|8|high|modern ice|Q C
+111|108|P70fcR|Rebuilt coach|1941|0|80|65|90|8|arch|blind|D
+112|108|P70gR|Reclining coach|1937|0|68|66|90|8|arch|one picture|Q C
+113|108|P70gsR|Skirted coach|1939|0|68|67|100|8|arch|one picture skirt|Q C
+114|108|P70hR|Modernized coach|1938|0|80|65|90|8|high|walk modern|Q C
+115|108|P70kR|Long distance|1940|0|56|67|100|8|arch|skirt lux|Q C
+116|108|P70L|Register special|1948|0|64|65|90|8|arch|lux|Q
+117|117|P70fba|Balloon roof recliner|1966|0|60|66|100|8|balloon|picture|Q
+118|117|P70fbc|Balloon roof special|1966|0|60|66|100|8|balloon|blind|Q
+119|117|P70fbd|Snack bar|1966|0|48|67|100|8|balloon|snack|Q
+120|120|P76|One-off coach|1930|0|72|65|90|8|high|lux blind|C
+135|135|P82|Budd recliner|1939|0|66|53|100|8|bud|modern split|W L
+121|135|P82A|Fleet of Modernism|1939|0|60|53|100|8|bud|modern|C W
+122|122|P85|Budd long distance|1940|0|60|52|100|8|bud|coach|C L
+123|122|P85A|Named coach|1941|0|56|55|100|8|smooth|picture|C L
+124|122|P85B|Leg-rest coach|1947|0|44|56|100|8|smooth|lux|C L
+125|122|P85C|Pressed Steel|1946|0|80|56|100|8|smooth|blind|C
+126|122|P85D|Budd recliner|1946|0|54|53|100|8|bud|blind|C L
+127|122|P85E|Budd recliner|1947|0|52|52|100|8|bud|one lux|C L
+128|122|P85F|Pullman recliner|1950|0|54|54|100|8|smooth|one picture|C L
+129|122|P85G|High density 6800|1950|0|92|54|100|8|smooth|dense|C
+130|122|P85H|Congressional|1951|0|60|52|100|8|bud|congress|C L
+131|131|P85K|Keystone tubular|1956|0|82|39|100|8|low|coach|Y
+132|131|HP53|Keystone power car|1956|0|20|45|100|5|aux|mail baggage|Y
+136|136|P85L|Inn series coach lounge|1963|0|64|56|100|8|bud|inn club one|W I
+137|136|P85L|Inn series snack bar|1963|0|64|56|100|8|bud|inn snack one|I
+138|136|P85M|Norfolk and Western rebuild|1964|0|84|56|100|8|bud|dense rebuild|W J
+139|136|P85N|New York Central coach|1967|0|64|55|100|8|bud|flute picture|O
+# Converted sleepers and coach rebuilds
+140|140|PU72|Pullman conversion|1943|0|72|71|80|8|pull|walk|C
+141|140|PU72R|Converted coach AC|1945|0|72|73|90|8|pull|walk ice|C
+142|140|PU84|Pullman conversion|1943|0|84|70|80|8|pull|dense|C
+143|140|PU88|Pullman conversion|1943|0|88|70|80|8|pull|split|C
+144|140|PU88R|Converted coach AC|1945|0|88|72|90|8|pull|split ice|C
+145|140|PU92|Pullman conversion|1943|0|92|71|80|8|pull|dense split|C
+146|140|PU92R|Converted coach AC|1945|0|92|73|90|8|pull|dense ice|C
+147|140|PUC50|Converted coach|1944|0|50|72|85|8|pull|snack|C
+148|140|PUC53|Converted coach|1944|0|53|72|85|8|pull|snack ice|C
+149|140|PUW127|Wartime high density|1943|0|127|75|75|8|pull|dense|C
+150|140|PUW134|Wartime high density|1943|0|134|76|75|8|pull|dense split|C
+151|140|Plan 2410|Unclassified rebuild|1945|0|72|71|80|8|pull|walk|C
+152|140|Plan 2410A|Unclassified rebuild|1945|0|72|71|80|8|pull|walk|C
+153|140|Plan 2410F|Unclassified rebuild|1945|0|72|71|80|8|pull|walk|C
+154|140|Plan 2410H|Unclassified rebuild|1945|0|72|71|80|8|pull|walk|C
+155|140|Plan 3410A|Unclassified rebuild|1945|0|72|71|80|8|pull|walk|C
+# Combines and head end
+160|160|PB70|Combine|1925|0|40|61|80|8|high|combine|C D
+161|160|PB70|Scheme 4 combine|1939|0|36|64|90|8|arch|combine picture|C
+162|160|PB70C|Combine|1935|0|40|63|85|8|high|combine blind|C
+163|160|PB70D|Rebuilt combine|1937|0|36|63|90|8|arch|combine|C D
+164|160|PB70E|Small coach section|1940|0|23|64|90|8|arch|double|C D
+165|160|PB70F|Combine|1941|0|44|63|90|8|arch|combine modern|C
+166|160|PBU52R|Pullman combine|1944|0|52|70|85|8|pull|combine ice|C
+167|167|PBM70|Passenger baggage mail|1925|0|24|65|80|8|high|postal|C
+168|167|PBM70A|Passenger baggage mail|1926|0|24|65|80|8|high|postal blind|C D
+169|169|PDB70|Lounge dormitory|1938|0|22|64|90|8|arch|double club|C
+170|169|PDB70A|Dormitory baggage|1940|0|20|64|90|8|high|double club|C
+171|169|PLB85|Baggage lounge|1949|0|27|55|100|8|smooth|combine club|C
+172|169|BD85|Baggage dormitory|1949|0|45|55|100|8|smooth|mail double|C
+173|169|PDB85|Coach dormitory|1951|0|18|54|100|8|bud|double club|C
+# Cafe, parlor and observation cars
+180|180|PC70|Cafe coach|1925|0|36|65|85|8|high|snack|C
+181|180|PC70B|Cafe coach|1930|0|36|65|85|8|high|snack blind|C
+182|180|PC70D|Cafe coach|1935|0|36|65|90|8|high|snack picture|C
+183|180|PC70E|Cafe coach|1939|0|36|65|90|8|arch|snack|C
+184|180|PLC70|Cafe lounge|1937|0|28|67|90|8|arch|snack club|C
+185|180|PLC70A|Cafe lounge|1939|0|28|67|90|8|arch|snack club skirt|C
+186|180|D78ED|Cafe coach|1940|0|36|68|90|8|arch|snack blind|C
+187|187|POC70|Observation cafe|1938|0|32|67|90|8|arch|tail snack|C
+188|187|POC85A|Observation cafe|1949|0|32|56|100|8|smooth|tail snack|C
+189|187|POC85B|Observation parlor|1951|0|30|55|100|8|bud|tail club|C
+190|187|POC85C|Observation parlor|1951|0|30|55|100|8|bud|tail club blind|C
+191|191|PP85|Parlor|1951|0|29|54|100|8|bud|club|C
+192|191|PP85A|Parlor|1951|0|29|54|100|8|bud|club blind|C
+193|191|PPL85|Parlor lounge|1951|0|26|55|100|8|bud|club snack|C
+194|194|PL85|Lounge|1951|0|34|54|100|8|bud|lux snack|C
+195|194|PLC85|Recreation lounge|1951|0|34|54|100|8|smooth|lux snack|C
+# Keystone Limited (fictional)
+220|25|K-6|Broadwing Electric|1947|4620|0|216|100|8|motor|keystone|0
+221|122|Meridian|Chair Car|1948|0|64|52|100|8|chair|keystone|0
+222|122|Meridian|Vista Dome|1950|0|48|60|100|8|dome|keystone|0
+223|187|Meridian|Observation Lounge|1949|0|36|56|100|8|lounge|keystone tail|0

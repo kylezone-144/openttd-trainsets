@@ -1,0 +1,193 @@
+﻿ID,Group ID,Section,Class,Model,Game year,Game hp,Game mph,Tonnes,Cargo,Capacity,Eighths,Body,Details,Source keys,Sprite row Y,First matching art ID,Road numbers or examples
+1,1,Locomotives,AA1,Tunnel test 10001,1905,1400,60,93,,0,5,box,dc trial,E R,1,1,10001
+2,1,Locomotives,AA1,Tunnel test 10002,1905,1240,60,92,,0,5,box,dc vents,E R,31,2,10002
+3,3,Locomotives,Odd D,Single-phase 10003,1907,750,45,73,,0,5,box,rods single trial,E R,61,3,10003
+4,4,Locomotives,Odd DD,Terminal prototype pair,1909,3000,50,178,,0,8,pair,dc rods trial,R A,91,4,3996–3999
+5,4,Locomotives,DD1,Penn Station pair,1910,3160,50,194,,0,8,pair,dc rods,E T,121,5,3932–3995 series
+6,6,Locomotives,FF1,Big Liz helper,1917,4000,21,234,,0,8,pair,helper rods,E,151,6,3931
+7,7,Locomotives,L5paw,Overhead prototype,1924,3040,70,179,,0,6,box,rods tall,E A,181,7,3930
+8,7,Locomotives,L5pdw,Westinghouse terminal,1924,3040,70,175,,0,6,box,dc rods,E A,211,8,"3922–3929, 7812–7815"
+9,7,Locomotives,L5pdb,Brown Boveri terminal,1927,3040,70,176,,0,6,box,dc rods vents,E A,241,9,7801–7807
+10,7,Locomotives,L5pdg,GE terminal,1927,3040,70,175,,0,6,box,dc rods tall,A,271,10,7808–7811
+11,11,Locomotives,BB1,AC yard pair,1926,1400,25,142,,0,6,pair,switch,E R,301,11,3900–3901
+12,11,Locomotives,BB2,Third-rail yard pair,1926,1400,25,142,,0,6,pair,dc switch,E R,331,12,3910–3921
+13,13,Locomotives,B1,Rat yard switcher,1933,700,25,71,,0,3,box,single switch,E T,361,13,Converted singles plus 5684–5697
+14,14,Locomotives,O1,Light passenger,1930,2000,80,156,,0,6,box,light,E A,391,14,7850–7851
+15,14,Locomotives,O1a,Light passenger,1930,2000,80,157,,0,6,box,light vents,E A,421,15,7852–7853
+16,14,Locomotives,O1b,Light passenger,1931,2500,80,158,,0,6,box,light slats,E A,451,16,7854–7855
+17,14,Locomotives,O1c,Light passenger,1931,2500,80,159,,0,6,box,light tall,E A,481,17,7856–7857
+18,18,Locomotives,P5,Main line prototype,1931,3750,90,170,,0,6,box,pacific trial,E R,511,18,"7898–7899, later 4700 and 4791"
+19,18,Locomotives,P5a,Main line boxcab,1932,3750,90,175,,0,6,box,pacific,E R,541,19,"4701–4790 series, including modified"
+20,18,Locomotives,P5a,Modified cab,1934,3750,90,179,,0,6,stream,modified,E R,571,20,Within 4701–4790
+21,18,Locomotives,P5b,Powered trucks 4702,1937,5000,90,190,,0,6,box,pacific traction,E R,601,21,4702 rebuilt
+22,22,Locomotives,L6,Freight prototype,1931,2500,50,155,,0,6,box,heavy,E T,631,22,"7825–7826, later 5938–5939"
+23,22,Locomotives,L6a,Lima freight,1934,2500,50,157,,0,6,box,heavy vents,E T,661,23,5940
+24,24,Locomotives,R1,Rigid-frame express,1934,5000,100,183,,0,7,stream,rigid,E R,691,24,"4800, then 4899 and 4999"
+25,25,Locomotives,GG1,Old Rivets 4800,1934,4620,90,216,,0,8,gg,rivets,E T,721,25,4800
+26,25,Locomotives,GG1,Welded five-stripe,1935,4620,100,216,,0,8,gg,stripe,E T G,751,26,4800–4938 across all paint schemes
+27,25,Locomotives,GG1,Tuscan limited,1952,4620,100,216,,0,8,gg,red,G T,781,27,Selected GG1s
+28,25,Locomotives,GG1,Broad stripe,1955,4620,100,216,,0,8,gg,broad,G T,811,28,Selected GG1s
+29,29,Locomotives,DD2,Freight 5800,1938,5000,70,191,,0,7,stream,freight,E A,841,29,5800
+30,30,Locomotives,E2b,GE experimental,1951,2500,75,135,,0,6,rect,two,E A,871,30,4939–4944
+31,31,Locomotives,E3b,Three-truck rectifier,1951,3000,75,171,,0,7,rect,three,E B,901,31,4995–4996
+32,31,Locomotives,E3c,Six-axle rectifier,1951,3000,75,174,,0,7,rect,six,E A,931,32,4997–4998
+33,33,Locomotives,FF2,Cascade motors,1956,3300,50,235,,0,8,box,cascade,E A,961,33,1–7
+34,34,Locomotives,E44,Brick freight,1960,4400,80,174,,0,7,hood,brick,E T,991,34,4400–4465 including E44a
+35,34,Locomotives,E44a,Silicon rectifier,1963,5000,80,176,,0,7,hood,silicon,F,1021,35,4458–4465 and upgrades
+36,36,Locomotives,Atlas,Dock shunter 2 and 7,1930,200,15,25,,0,3,shop,dc switch,A V,1051,36,2 and 7
+40,40,Electric cars and trailers,MP38,Hudson tubes,1911,320,45,33,PASS,44,5,tube,dc,H C,1081,40,1901–1960
+41,40,Electric cars and trailers,MP38A,Newark extension,1927,320,45,34,PASS,44,5,tube,dc modern,H C,1171,41,1961–1972
+42,42,Electric cars and trailers,MP52,Double-ended 1200-1205,1958,400,55,32,PASS,44,5,tube,dc stainless,H,1261,42,1200–1205
+70,42,Electric cars and trailers,MP52,Single-ended 1206-1229,1958,400,55,32,PASS,44,5,tube,dc singleend stainless,H,1351,70,1206–1229
+43,43,Electric cars and trailers,MP54E1,Paoli local,1915,400,55,65,PASS,72,6,owl,old,M C,1441,43,
+44,43,Electric cars and trailers,MP54E2,Suburban motor,1926,400,55,65,PASS,72,6,owl,vents,M C,1531,44,
+45,43,Electric cars and trailers,MP54E3,Trailer motor,1932,740,65,68,PASS,72,6,owl,heavy,M C,1621,45,"459–496, 4568–4575"
+46,43,Electric cars and trailers,MP54E5,Wilmington rebuild,1950,450,65,66,PASS,72,6,owl,modern,M C,1711,46,
+47,43,Electric cars and trailers,MP54E6,Altoona rebuild,1951,508,65,66,PASS,72,6,owl,modern slats,M C,1801,47,
+48,48,Electric cars and trailers,MPB54E1,Suburban combine,1915,400,55,64,PASS,52,6,owl,combine,M C,1891,48,
+49,48,Electric cars and trailers,MPB54BE3,Trailer combine,1932,740,65,67,PASS,40,6,owl,double heavy,M,1981,49,
+50,48,Electric cars and trailers,MPB54E5,Rebuilt combine,1950,450,65,65,PASS,52,6,owl,combine modern,M C,2071,50,
+51,51,Electric cars and trailers,MB62E1,Baggage motor,1915,400,55,63,MAIL,48,6,owl,baggage mail,C M,2161,51,
+52,51,Electric cars and trailers,MB62E2,Express motor,1926,400,55,64,MAIL,50,6,owl,baggage mail vents,C M,2251,52,
+53,51,Electric cars and trailers,MBM62,Postal motor,1926,400,55,65,MAIL,42,6,owl,mail postal,M,2341,53,
+54,54,Electric cars and trailers,MP54T,Suburban trailer,1932,0,65,50,PASS,72,6,owl,trailer,M C,2431,54,
+55,55,Electric cars and trailers,MBM62T,Postal trailer,1932,0,65,48,MAIL,44,6,owl,mail postal trailer,M C,2461,55,
+56,55,Electric cars and trailers,BM70KA,Mail trailer,1940,0,65,62,MAIL,54,8,high,mail postal,C,2491,56,
+57,55,Electric cars and trailers,BM70L,Mail trailer,1940,0,65,63,MAIL,54,8,arch,mail postal,C,2521,57,
+58,58,Electric cars and trailers,MP85,Budd Pioneer III,1958,400,80,41,PASS,100,8,silver,pioneer,P T,2551,58,150–155
+59,59,Electric cars and trailers,MP85B,Silverliner II 201-219,1963,550,80,46,PASS,124,8,silver,blind bud,S T X,2641,59,201–219
+71,59,Electric cars and trailers,MP85C,Silverliner II 251-269,1963,550,80,46,PASS,127,8,silver,bud,S T X,2731,71,251–269
+60,60,Electric cars and trailers,MP85DE2,Silverliner III 220-229,1967,550,80,48,PASS,124,8,silver,stl,T U,2821,60,220–229
+61,60,Electric cars and trailers,MP85EE2,Silverliner III 230-231,1967,550,80,48,PASS,124,8,silver,stl,T U,2911,60,230–231
+62,60,Electric cars and trailers,MP85FE2,Silverliner III 232-233,1967,550,80,48,PASS,124,8,silver,stl,T U,3001,60,232–233
+63,60,Electric cars and trailers,MP85GE2,Silverliner III 234-235,1967,550,80,48,PASS,124,8,silver,stl,T U,3091,60,234–235
+64,60,Electric cars and trailers,MP85HE2,Silverliner III 236-237,1967,550,80,48,PASS,124,8,silver,stl,T U,3181,60,236–237
+65,60,Electric cars and trailers,MP85JE2,Silverliner III 238-239,1967,550,80,48,PASS,124,8,silver,stl,T U,3271,60,238–239
+66,66,Electric cars and trailers,MP85E3,DOT test car T1-T4,1967,550,156,49,,0,8,silver,test,T Z,3361,66,T1–T4
+67,67,Electric cars and trailers,MP85E4,Metroliner coach,1967,1200,125,76,PASS,76,8,metro,coach,T Z,3451,67,800–830
+68,67,Electric cars and trailers,MPC85E5,Metroliner snack bar,1967,1200,125,76,PASS,60,8,metro,snack,T Z,3541,68,850–869
+69,67,Electric cars and trailers,MPB85E5,Metroliner club,1967,1200,125,77,PASS,34,8,metro,club,T Z,3631,69,880–889
+200,200,Wooden coaches,PA,Early standard coach,1862,0,35,16,PASS,44,4,wood,early low open,W,3721,200,
+201,200,Wooden coaches,PB,Wood coach,1866,0,35,17,PASS,46,4,wood,early open,W,3751,201,
+202,200,Wooden coaches,PC,Wood coach,1870,0,40,18,PASS,48,4,wood,early open trim,W,3781,202,
+203,200,Wooden coaches,PD,Wood coach,1876,0,40,20,PASS,50,5,wood,early open trim,W,3811,203,
+204,200,Wooden coaches,PE,Wood coach,1880,0,45,21,PASS,52,5,wood,early open,W,3841,204,
+80,80,Wooden coaches,PF,Open platform,1886,0,50,23,PASS,58,5,wood,open,N W,3871,80,Example 3556
+205,80,Wooden coaches,PG,Platform coach,1890,0,50,25,PASS,54,5,wood,open trim,W,3901,205,
+206,80,Wooden coaches,PG,Vestibule coach,1892,0,50,26,PASS,54,5,wood,trim vest,W,3931,206,
+81,80,Wooden coaches,PH,Day coach,1896,0,55,26,PASS,48,5,wood,day,N W,3961,81,
+207,80,Wooden coaches,PH,Vestibule coach,1897,0,55,27,PASS,48,5,wood,vest,W,3991,207,
+208,80,Wooden coaches,PH,Wide vestibule,1898,0,55,28,PASS,48,5,wood,wide,W,4021,208,
+209,80,Wooden coaches,PI,Wood coach,1900,0,55,29,PASS,56,5,wood,trim wide,W,4051,209,
+82,82,Wooden coaches,PK,Narrow vestibule,1902,0,60,35,PASS,60,6,wood,vest,K W,4081,82,Example 1444
+210,82,Wooden coaches,PK,Early steps,1902,0,60,35,PASS,60,6,wood,steps vest,W,4111,210,
+211,82,Wooden coaches,PK,Revised steps,1903,0,60,35,PASS,60,6,wood,steps trim vest,W,4141,211,
+212,82,Wooden coaches,PK,Wide vestibule,1904,0,60,36,PASS,60,6,wood,wide,W,4171,212,
+213,82,Wooden coaches,PK,Revised heating,1905,0,60,36,PASS,60,6,wood,heat wide,W,4201,213,
+214,82,Wooden coaches,PL,Late wood coach,1906,0,60,38,PASS,64,6,wood,trim wide,W,4231,214,
+83,83,Coaches,P58,Early coach,1907,0,65,49,PASS,64,6,high,old,D,4261,83,
+84,84,Coaches,mP54,Suburban coach,1908,0,65,45,PASS,72,6,owl,plain,M C,4291,84,
+85,84,Coaches,mP54C,Suburban coach,1915,0,65,47,PASS,72,6,owl,plain vents,C,4321,85,
+86,84,Coaches,mPB54,Short combine,1909,0,65,48,PASS,52,6,owl,combine plain,M,4351,86,
+87,84,Coaches,mPB54B,Long combine,1914,0,65,48,PASS,40,6,owl,double plain,M,4381,87,
+88,84,Coaches,mPBM54,Mail combine,1915,0,65,50,PASS,24,6,owl,plain postal,M,4411,88,
+90,90,Coaches,P70,Original steel,1907,0,80,59,PASS,88,8,high,old,Q C,4441,90,
+91,90,Coaches,P70,Walkover,1926,0,80,60,PASS,80,8,high,walk,Q,4471,91,
+92,90,Coaches,P70,De Luxe 7203-7206,1930,0,90,61,PASS,56,8,high,lux,Q C,4501,92,7203–7206
+133,90,Coaches,P70,De Luxe 7207-7208,1930,0,90,61,PASS,60,8,high,blind lux,C,4531,133,7207–7208
+134,90,Coaches,P70,Bucket seats 3600 and 3603,1930,0,80,61,PASS,80,8,high,bucket,C,4561,134,"3600, 3603"
+93,90,Coaches,P70R,Ice air conditioning,1933,0,90,63,PASS,80,8,high,ice,Q,4591,93,
+94,90,Coaches,P70R,Reduced seating,1936,0,90,64,PASS,76,8,high,blind ice,Q,4621,94,
+95,90,Coaches,P70R,Coach broiler,1935,0,90,65,PASS,70,8,high,ice snack,Q,4651,95,
+96,90,Coaches,P70R,De Luxe,1933,0,90,64,PASS,80,8,high,ice lux,Q,4681,96,
+97,97,Coaches,P70bR,Buffet parlor,1934,0,90,67,PASS,42,8,high,club snack,Q C,4711,97,3620–3621
+98,97,Coaches,P70c,Parlor compartments,1931,0,90,66,PASS,54,8,high,club,Q,4741,98,
+99,97,Coaches,P70cR,Air-conditioned parlor,1934,0,90,67,PASS,54,8,high,club ice,Q,4771,99,
+100,100,Coaches,P70d,Divided coach,1911,0,80,61,PASS,88,8,high,split,Q C,4801,100,
+101,100,Coaches,P70d,Divided walkover,1928,0,80,62,PASS,80,8,high,split walk,Q,4831,101,
+102,100,Coaches,P70dR,Divided coach with AC,1934,0,90,65,PASS,80,8,high,ice split,Q,4861,102,
+103,103,Coaches,P70R,Scheme 1 luggage,1936,0,90,66,PASS,60,8,high,combine ice,Q,4891,103,3525
+104,103,Coaches,P70R,Scheme 2 picture windows,1936,0,90,66,PASS,60,8,high,ice picture,Q,4921,104,3521
+105,103,Coaches,P70eR,Scheme 3 center lavatory,1936,0,90,66,PASS,42,8,high,picture split,Q C,4951,105,3244
+106,103,Coaches,P70eR,Scheme 4 reclining,1936,0,90,66,PASS,72,8,high,blind picture,Q C,4981,106,1497
+107,103,Coaches,P70eR,Scheme 5 rotating,1936,0,90,66,PASS,76,8,high,blind,Q C,5011,107,3243
+108,108,Coaches,P70fR,Scheme 6 single vestibule,1937,0,90,65,PASS,84,8,arch,one,Q C,5041,108,"3774–3935, 1306"
+109,108,Coaches,P70faR,Double vestibule,1938,0,90,65,PASS,80,8,arch,walk,Q C,5071,109,"3936–3984, 3200–3229"
+110,108,Coaches,P70fbR,Postwar clerestory,1948,0,90,66,PASS,72,8,high,ice modern,Q C,5101,110,
+111,108,Coaches,P70fcR,Rebuilt coach,1941,0,90,65,PASS,80,8,arch,blind,D,5131,111,
+112,108,Coaches,P70gR,Reclining coach,1937,0,90,66,PASS,68,8,arch,one picture,Q C,5161,112,
+113,108,Coaches,P70gsR,Skirted coach,1939,0,100,67,PASS,68,8,arch,one picture skirt,Q C,5191,113,4194–4243 and 4310–4399 series
+114,108,Coaches,P70hR,Modernized coach,1938,0,90,65,PASS,80,8,high,modern walk,Q C,5221,114,3230–3242
+115,108,Coaches,P70kR,Long distance,1940,0,100,67,PASS,56,8,arch,lux skirt,Q C,5251,115,4244–4309
+116,108,Coaches,P70L,Register special,1948,0,90,65,PASS,64,8,arch,lux,Q,5281,116,
+117,117,Coaches,P70fba,Balloon roof recliner,1966,0,100,66,PASS,60,8,balloon,picture,Q,5311,117,
+118,117,Coaches,P70fbc,Balloon roof special,1966,0,100,66,PASS,60,8,balloon,blind,Q,5341,118,
+119,117,Coaches,P70fbd,Snack bar,1966,0,100,67,PASS,48,8,balloon,snack,Q,5371,119,
+120,120,Coaches,P76,One-off coach,1930,0,90,65,PASS,72,8,high,blind lux,C,5401,120,
+135,135,Coaches,P82,Budd recliner,1939,0,100,53,PASS,66,8,bud,modern split,W L,5431,135,"Examples 4000, 4008 and 4014"
+121,135,Coaches,P82A,Fleet of Modernism,1939,0,100,53,PASS,60,8,bud,modern,C W,5461,121,
+122,122,Coaches,P85,Budd long distance,1940,0,100,52,PASS,60,8,bud,coach,C L,5491,122,4018–4029
+123,122,Coaches,P85A,Named coach,1941,0,100,55,PASS,56,8,smooth,picture,C L,5521,123,Example 4030
+124,122,Coaches,P85B,Leg-rest coach,1947,0,100,56,PASS,44,8,smooth,lux,C L,5551,124,"4068–4091, 4100–4169"
+125,122,Coaches,P85C,Pressed Steel,1946,0,100,56,PASS,80,8,smooth,blind,C,5581,125,
+126,122,Coaches,P85D,Budd recliner,1946,0,100,53,PASS,54,8,bud,blind,C L,5611,126,4046–4057
+127,122,Coaches,P85E,Budd recliner,1947,0,100,52,PASS,52,8,bud,lux one,C L,5641,127,4058–4067
+128,122,Coaches,P85F,Pullman recliner,1950,0,100,54,PASS,54,8,smooth,one picture,C L,5671,128,Example 4043
+129,122,Coaches,P85G,High density 6800,1950,0,100,54,PASS,92,8,smooth,dense,C,5701,129,6800
+130,122,Coaches,P85H,Congressional,1951,0,100,52,PASS,60,8,bud,congress,C L,5731,130,Example 1572
+131,131,Coaches,P85K,Keystone tubular,1956,0,100,39,PASS,82,8,low,coach,Y,5761,131,
+132,131,Coaches,HP53,Keystone power car,1956,0,100,45,MAIL,20,5,aux,baggage mail,Y,5791,132,
+136,136,Coaches,P85L,Inn series coach lounge,1963,0,100,56,PASS,64,8,bud,club inn one,W I,5821,136,1500–1547
+137,136,Coaches,P85L,Inn series snack bar,1963,0,100,56,PASS,64,8,bud,inn one snack,I,5851,137,1548–1549
+138,136,Coaches,P85M,Norfolk and Western rebuild,1964,0,100,56,PASS,84,8,bud,dense rebuild,W J,5881,138,1480–1499
+139,136,Coaches,P85N,New York Central coach,1967,0,100,55,PASS,64,8,bud,flute picture,O,5911,139,1400–1424
+140,140,Converted sleepers and coach rebuilds,PU72,Pullman conversion,1943,0,80,71,PASS,72,8,pull,walk,C,5941,140,
+141,140,Converted sleepers and coach rebuilds,PU72R,Converted coach AC,1945,0,90,73,PASS,72,8,pull,ice walk,C,5971,141,
+142,140,Converted sleepers and coach rebuilds,PU84,Pullman conversion,1943,0,80,70,PASS,84,8,pull,dense,C,6001,142,
+143,140,Converted sleepers and coach rebuilds,PU88,Pullman conversion,1943,0,80,70,PASS,88,8,pull,split,C,6031,143,
+144,140,Converted sleepers and coach rebuilds,PU88R,Converted coach AC,1945,0,90,72,PASS,88,8,pull,ice split,C,6061,144,
+145,140,Converted sleepers and coach rebuilds,PU92,Pullman conversion,1943,0,80,71,PASS,92,8,pull,dense split,C,6091,145,
+146,140,Converted sleepers and coach rebuilds,PU92R,Converted coach AC,1945,0,90,73,PASS,92,8,pull,dense ice,C,6121,146,
+147,140,Converted sleepers and coach rebuilds,PUC50,Converted coach,1944,0,85,72,PASS,50,8,pull,snack,C,6151,147,
+148,140,Converted sleepers and coach rebuilds,PUC53,Converted coach,1944,0,85,72,PASS,53,8,pull,ice snack,C,6181,148,
+149,140,Converted sleepers and coach rebuilds,PUW127,Wartime high density,1943,0,75,75,PASS,127,8,pull,dense,C,6211,149,
+150,140,Converted sleepers and coach rebuilds,PUW134,Wartime high density,1943,0,75,76,PASS,134,8,pull,dense split,C,6241,150,
+151,140,Converted sleepers and coach rebuilds,Plan 2410,Unclassified rebuild,1945,0,80,71,PASS,72,8,pull,walk,C,6271,140,
+152,140,Converted sleepers and coach rebuilds,Plan 2410A,Unclassified rebuild,1945,0,80,71,PASS,72,8,pull,walk,C,6301,140,
+153,140,Converted sleepers and coach rebuilds,Plan 2410F,Unclassified rebuild,1945,0,80,71,PASS,72,8,pull,walk,C,6331,140,
+154,140,Converted sleepers and coach rebuilds,Plan 2410H,Unclassified rebuild,1945,0,80,71,PASS,72,8,pull,walk,C,6361,140,
+155,140,Converted sleepers and coach rebuilds,Plan 3410A,Unclassified rebuild,1945,0,80,71,PASS,72,8,pull,walk,C,6391,140,
+160,160,Combines and head end,PB70,Combine,1925,0,80,61,PASS,40,8,high,combine,C D,6421,160,5113–5127
+161,160,Combines and head end,PB70,Scheme 4 combine,1939,0,90,64,PASS,36,8,arch,combine picture,C,6451,161,5100–5112
+162,160,Combines and head end,PB70C,Combine,1935,0,85,63,PASS,40,8,high,blind combine,C,6481,162,
+163,160,Combines and head end,PB70D,Rebuilt combine,1937,0,90,63,PASS,36,8,arch,combine,C D,6511,163,
+164,160,Combines and head end,PB70E,Small coach section,1940,0,90,64,PASS,23,8,arch,double,C D,6541,164,
+165,160,Combines and head end,PB70F,Combine,1941,0,90,63,PASS,44,8,arch,combine modern,C,6571,161,
+166,160,Combines and head end,PBU52R,Pullman combine,1944,0,85,70,PASS,52,8,pull,combine ice,C,6601,166,
+167,167,Combines and head end,PBM70,Passenger baggage mail,1925,0,80,65,PASS,24,8,high,postal,C,6631,167,
+168,167,Combines and head end,PBM70A,Passenger baggage mail,1926,0,80,65,PASS,24,8,high,blind postal,C D,6661,168,
+169,169,Combines and head end,PDB70,Lounge dormitory,1938,0,90,64,PASS,22,8,arch,club double,C,6691,169,
+170,169,Combines and head end,PDB70A,Dormitory baggage,1940,0,90,64,PASS,20,8,high,club double,C,6721,170,
+171,169,Combines and head end,PLB85,Baggage lounge,1949,0,100,55,PASS,27,8,smooth,club combine,C,6751,171,6695–6699
+172,169,Combines and head end,BD85,Baggage dormitory,1949,0,100,55,MAIL,45,8,smooth,double mail,C,6781,172,
+173,169,Combines and head end,PDB85,Coach dormitory,1951,0,100,54,PASS,18,8,bud,club double,C,6811,173,
+180,180,"Cafe, parlor and observation cars",PC70,Cafe coach,1925,0,85,65,PASS,36,8,high,snack,C,6841,180,
+181,180,"Cafe, parlor and observation cars",PC70B,Cafe coach,1930,0,85,65,PASS,36,8,high,blind snack,C,6871,181,
+182,180,"Cafe, parlor and observation cars",PC70D,Cafe coach,1935,0,90,65,PASS,36,8,high,picture snack,C,6901,182,
+183,180,"Cafe, parlor and observation cars",PC70E,Cafe coach,1939,0,90,65,PASS,36,8,arch,snack,C,6931,183,
+184,180,"Cafe, parlor and observation cars",PLC70,Cafe lounge,1937,0,90,67,PASS,28,8,arch,club snack,C,6961,184,
+185,180,"Cafe, parlor and observation cars",PLC70A,Cafe lounge,1939,0,90,67,PASS,28,8,arch,club skirt snack,C,6991,185,
+186,180,"Cafe, parlor and observation cars",D78ED,Cafe coach,1940,0,90,68,PASS,36,8,arch,blind snack,C,7021,186,
+187,187,"Cafe, parlor and observation cars",POC70,Observation cafe,1938,0,90,67,PASS,32,8,arch,snack tail,C,7051,187,
+188,187,"Cafe, parlor and observation cars",POC85A,Observation cafe,1949,0,100,56,PASS,32,8,smooth,snack tail,C,7111,188,
+189,187,"Cafe, parlor and observation cars",POC85B,Observation parlor,1951,0,100,55,PASS,30,8,bud,club tail,C,7171,189,
+190,187,"Cafe, parlor and observation cars",POC85C,Observation parlor,1951,0,100,55,PASS,30,8,bud,blind club tail,C,7231,190,
+191,191,"Cafe, parlor and observation cars",PP85,Parlor,1951,0,100,54,PASS,29,8,bud,club,C,7291,191,
+192,191,"Cafe, parlor and observation cars",PP85A,Parlor,1951,0,100,54,PASS,29,8,bud,blind club,C,7321,192,
+193,191,"Cafe, parlor and observation cars",PPL85,Parlor lounge,1951,0,100,55,PASS,26,8,bud,club snack,C,7351,193,
+194,194,"Cafe, parlor and observation cars",PL85,Lounge,1951,0,100,54,PASS,34,8,bud,lux snack,C,7381,194,
+195,194,"Cafe, parlor and observation cars",PLC85,Recreation lounge,1951,0,100,54,PASS,34,8,smooth,lux snack,C,7411,195,
+220,25,Keystone Limited (fictional),K-6,Broadwing Electric,1947,4620,100,216,,0,8,motor,keystone,0,7441,220,
+221,122,Keystone Limited (fictional),Meridian,Chair Car,1948,0,100,52,PASS,64,8,chair,keystone,0,7471,221,
+222,122,Keystone Limited (fictional),Meridian,Vista Dome,1950,0,100,60,PASS,48,8,dome,keystone,0,7501,222,
+223,187,Keystone Limited (fictional),Meridian,Observation Lounge,1949,0,100,56,PASS,36,8,lounge,keystone tail,0,7531,223,

@@ -1,0 +1,199 @@
+##grflangid 0x01
+STR_NAME :Pennsylvania Railroad - Electric Lines
+STR_ABOUT :PRR electric locomotives, multiple units and passenger cars through 1967. Includes the fictional Keystone Limited under GG1, P85 and POC70. All powered models use electrified rail.
+STR_KS_RED :Tuscan red for the Keystone Limited
+STR_KS_REDDESC :Use Tuscan red for the K-6 and Meridian cars. Leave off for Brunswick green. Company colours take precedence.
+STR_CC :Use company colours
+STR_CCDESC :Replace painted panels with your primary colour. Leave stainless steel, lamps, windows and gold lining intact.
+STR_U1 :PRR AA1 - Tunnel test 10001
+STR_U2 :PRR AA1 - Tunnel test 10002
+STR_U3 :PRR Odd D - Single-phase 10003
+STR_U4 :PRR Odd DD - Terminal prototype pair
+STR_U5 :PRR DD1 - Penn Station pair
+STR_U6 :PRR FF1 - Big Liz helper
+STR_U7 :PRR L5paw - Overhead prototype
+STR_U8 :PRR L5pdw - Westinghouse terminal
+STR_U9 :PRR L5pdb - Brown Boveri terminal
+STR_U10 :PRR L5pdg - GE terminal
+STR_U11 :PRR BB1 - AC yard pair
+STR_U12 :PRR BB2 - Third-rail yard pair
+STR_U13 :PRR B1 - Rat yard switcher
+STR_U14 :PRR O1 - Light passenger
+STR_U15 :PRR O1a - Light passenger
+STR_U16 :PRR O1b - Light passenger
+STR_U17 :PRR O1c - Light passenger
+STR_U18 :PRR P5 - Main line prototype
+STR_U19 :PRR P5a - Main line boxcab
+STR_U20 :PRR P5a - Modified cab
+STR_U21 :PRR P5b - Powered trucks 4702
+STR_U22 :PRR L6 - Freight prototype
+STR_U23 :PRR L6a - Lima freight
+STR_U24 :PRR R1 - Rigid-frame express
+STR_U25 :PRR GG1 - Old Rivets 4800
+STR_U26 :PRR GG1 - Welded five-stripe
+STR_U27 :PRR GG1 - Tuscan limited
+STR_U28 :PRR GG1 - Broad stripe
+STR_U29 :PRR DD2 - Freight 5800
+STR_U30 :PRR E2b - GE experimental
+STR_U31 :PRR E3b - Three-truck rectifier
+STR_U32 :PRR E3c - Six-axle rectifier
+STR_U33 :PRR FF2 - Cascade motors
+STR_U34 :PRR E44 - Brick freight
+STR_U35 :PRR E44a - Silicon rectifier
+STR_U36 :PRR Atlas - Dock shunter 2 and 7
+STR_U40 :PRR MP38 - Hudson tubes
+STR_U41 :PRR MP38A - Newark extension
+STR_U42 :PRR MP52 - Double-ended 1200-1205
+STR_U70 :PRR MP52 - Single-ended 1206-1229
+STR_U43 :PRR MP54E1 - Paoli local
+STR_U44 :PRR MP54E2 - Suburban motor
+STR_U45 :PRR MP54E3 - Trailer motor
+STR_U46 :PRR MP54E5 - Wilmington rebuild
+STR_U47 :PRR MP54E6 - Altoona rebuild
+STR_U48 :PRR MPB54E1 - Suburban combine
+STR_U49 :PRR MPB54BE3 - Trailer combine
+STR_U50 :PRR MPB54E5 - Rebuilt combine
+STR_U51 :PRR MB62E1 - Baggage motor
+STR_U52 :PRR MB62E2 - Express motor
+STR_U53 :PRR MBM62 - Postal motor
+STR_U54 :PRR MP54T - Suburban trailer
+STR_U55 :PRR MBM62T - Postal trailer
+STR_U56 :PRR BM70KA - Mail trailer
+STR_U57 :PRR BM70L - Mail trailer
+STR_U58 :PRR MP85 - Budd Pioneer III
+STR_U59 :PRR MP85B - Silverliner II 201-219
+STR_U71 :PRR MP85C - Silverliner II 251-269
+STR_U60 :PRR MP85DE2 - Silverliner III 220-229
+STR_U61 :PRR MP85EE2 - Silverliner III 230-231
+STR_U62 :PRR MP85FE2 - Silverliner III 232-233
+STR_U63 :PRR MP85GE2 - Silverliner III 234-235
+STR_U64 :PRR MP85HE2 - Silverliner III 236-237
+STR_U65 :PRR MP85JE2 - Silverliner III 238-239
+STR_U66 :PRR MP85E3 - DOT test car T1-T4
+STR_U67 :PRR MP85E4 - Metroliner coach
+STR_U68 :PRR MPC85E5 - Metroliner snack bar
+STR_U69 :PRR MPB85E5 - Metroliner club
+STR_U200 :PRR PA - Early standard coach
+STR_U201 :PRR PB - Wood coach
+STR_U202 :PRR PC - Wood coach
+STR_U203 :PRR PD - Wood coach
+STR_U204 :PRR PE - Wood coach
+STR_U80 :PRR PF - Open platform
+STR_U205 :PRR PG - Platform coach
+STR_U206 :PRR PG - Vestibule coach
+STR_U81 :PRR PH - Day coach
+STR_U207 :PRR PH - Vestibule coach
+STR_U208 :PRR PH - Wide vestibule
+STR_U209 :PRR PI - Wood coach
+STR_U82 :PRR PK - Narrow vestibule
+STR_U210 :PRR PK - Early steps
+STR_U211 :PRR PK - Revised steps
+STR_U212 :PRR PK - Wide vestibule
+STR_U213 :PRR PK - Revised heating
+STR_U214 :PRR PL - Late wood coach
+STR_U83 :PRR P58 - Early coach
+STR_U84 :PRR mP54 - Suburban coach
+STR_U85 :PRR mP54C - Suburban coach
+STR_U86 :PRR mPB54 - Short combine
+STR_U87 :PRR mPB54B - Long combine
+STR_U88 :PRR mPBM54 - Mail combine
+STR_U90 :PRR P70 - Original steel
+STR_U91 :PRR P70 - Walkover
+STR_U92 :PRR P70 - De Luxe 7203-7206
+STR_U133 :PRR P70 - De Luxe 7207-7208
+STR_U134 :PRR P70 - Bucket seats 3600 and 3603
+STR_U93 :PRR P70R - Ice air conditioning
+STR_U94 :PRR P70R - Reduced seating
+STR_U95 :PRR P70R - Coach broiler
+STR_U96 :PRR P70R - De Luxe
+STR_U97 :PRR P70bR - Buffet parlor
+STR_U98 :PRR P70c - Parlor compartments
+STR_U99 :PRR P70cR - Air-conditioned parlor
+STR_U100 :PRR P70d - Divided coach
+STR_U101 :PRR P70d - Divided walkover
+STR_U102 :PRR P70dR - Divided coach with AC
+STR_U103 :PRR P70R - Scheme 1 luggage
+STR_U104 :PRR P70R - Scheme 2 picture windows
+STR_U105 :PRR P70eR - Scheme 3 center lavatory
+STR_U106 :PRR P70eR - Scheme 4 reclining
+STR_U107 :PRR P70eR - Scheme 5 rotating
+STR_U108 :PRR P70fR - Scheme 6 single vestibule
+STR_U109 :PRR P70faR - Double vestibule
+STR_U110 :PRR P70fbR - Postwar clerestory
+STR_U111 :PRR P70fcR - Rebuilt coach
+STR_U112 :PRR P70gR - Reclining coach
+STR_U113 :PRR P70gsR - Skirted coach
+STR_U114 :PRR P70hR - Modernized coach
+STR_U115 :PRR P70kR - Long distance
+STR_U116 :PRR P70L - Register special
+STR_U117 :PRR P70fba - Balloon roof recliner
+STR_U118 :PRR P70fbc - Balloon roof special
+STR_U119 :PRR P70fbd - Snack bar
+STR_U120 :PRR P76 - One-off coach
+STR_U135 :PRR P82 - Budd recliner
+STR_U121 :PRR P82A - Fleet of Modernism
+STR_U122 :PRR P85 - Budd long distance
+STR_U123 :PRR P85A - Named coach
+STR_U124 :PRR P85B - Leg-rest coach
+STR_U125 :PRR P85C - Pressed Steel
+STR_U126 :PRR P85D - Budd recliner
+STR_U127 :PRR P85E - Budd recliner
+STR_U128 :PRR P85F - Pullman recliner
+STR_U129 :PRR P85G - High density 6800
+STR_U130 :PRR P85H - Congressional
+STR_U131 :PRR P85K - Keystone tubular
+STR_U132 :PRR HP53 - Keystone power car
+STR_U136 :PRR P85L - Inn series coach lounge
+STR_U137 :PRR P85L - Inn series snack bar
+STR_U138 :PRR P85M - Norfolk and Western rebuild
+STR_U139 :PRR P85N - New York Central coach
+STR_U140 :PRR PU72 - Pullman conversion
+STR_U141 :PRR PU72R - Converted coach AC
+STR_U142 :PRR PU84 - Pullman conversion
+STR_U143 :PRR PU88 - Pullman conversion
+STR_U144 :PRR PU88R - Converted coach AC
+STR_U145 :PRR PU92 - Pullman conversion
+STR_U146 :PRR PU92R - Converted coach AC
+STR_U147 :PRR PUC50 - Converted coach
+STR_U148 :PRR PUC53 - Converted coach
+STR_U149 :PRR PUW127 - Wartime high density
+STR_U150 :PRR PUW134 - Wartime high density
+STR_U151 :PRR Plan 2410 - Unclassified rebuild
+STR_U152 :PRR Plan 2410A - Unclassified rebuild
+STR_U153 :PRR Plan 2410F - Unclassified rebuild
+STR_U154 :PRR Plan 2410H - Unclassified rebuild
+STR_U155 :PRR Plan 3410A - Unclassified rebuild
+STR_U160 :PRR PB70 - Combine
+STR_U161 :PRR PB70 - Scheme 4 combine
+STR_U162 :PRR PB70C - Combine
+STR_U163 :PRR PB70D - Rebuilt combine
+STR_U164 :PRR PB70E - Small coach section
+STR_U165 :PRR PB70F - Combine
+STR_U166 :PRR PBU52R - Pullman combine
+STR_U167 :PRR PBM70 - Passenger baggage mail
+STR_U168 :PRR PBM70A - Passenger baggage mail
+STR_U169 :PRR PDB70 - Lounge dormitory
+STR_U170 :PRR PDB70A - Dormitory baggage
+STR_U171 :PRR PLB85 - Baggage lounge
+STR_U172 :PRR BD85 - Baggage dormitory
+STR_U173 :PRR PDB85 - Coach dormitory
+STR_U180 :PRR PC70 - Cafe coach
+STR_U181 :PRR PC70B - Cafe coach
+STR_U182 :PRR PC70D - Cafe coach
+STR_U183 :PRR PC70E - Cafe coach
+STR_U184 :PRR PLC70 - Cafe lounge
+STR_U185 :PRR PLC70A - Cafe lounge
+STR_U186 :PRR D78ED - Cafe coach
+STR_U187 :PRR POC70 - Observation cafe
+STR_U188 :PRR POC85A - Observation cafe
+STR_U189 :PRR POC85B - Observation parlor
+STR_U190 :PRR POC85C - Observation parlor
+STR_U191 :PRR PP85 - Parlor
+STR_U192 :PRR PP85A - Parlor
+STR_U193 :PRR PPL85 - Parlor lounge
+STR_U194 :PRR PL85 - Lounge
+STR_U195 :PRR PLC85 - Recreation lounge
+STR_U220 :Keystone K-6 Broadwing Electric (fictional)
+STR_U221 :Keystone Meridian Chair Car (fictional)
+STR_U222 :Keystone Meridian Vista Dome (fictional)
+STR_U223 :Keystone Meridian Observation Lounge (fictional)
